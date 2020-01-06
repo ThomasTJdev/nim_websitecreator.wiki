@@ -16,9 +16,9 @@ Insert the data into the service file.
 
 # Enable autostart and start it
 ```
-sudo systemctl enable nimha
-sudo systemctl start nimha
-sudo systemctl status nimha
+sudo systemctl enable nimwc
+sudo systemctl start nimwc
+sudo systemctl status nimwc
 ```
 
 # View status and log
